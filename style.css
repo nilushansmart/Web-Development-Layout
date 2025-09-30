@@ -4,5 +4,27 @@
 }
 
 .nav{
-    
+    background-color: #DB8C33;
+    width: 100%;
+    display: flex;
+    justify-content:space-between;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.nav ul{
+    list-style: none;
+    display: flex;
+    /* flex-direction: row; */
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 100px;
+    margin-right: 20px;
+    color: #fff;
+}
+
+.nav img{
+    height: 70px;
+    width: 70px;
+    padding: 10px;
 }
