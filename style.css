@@ -28,3 +28,60 @@
     width: 70px;
     padding: 10px;
 }
+
+.form{ 
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+}
+
+#service-titile{
+    margin: 10px;
+    padding: 20px;
+}
+.services{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.demo{
+    background-color: #DB8C33;
+    color: #fff;
+    width: 200px;
+    height: 200px;
+    border: none;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-items: center;
+    padding: 10px;
+}
+
+.demo img{
+    height: 30px;
+    width: 30px;
+    margin: 10px;
+}
+
+.footer{
+    background-color: #D9D9D9;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.contact{
+    background-color: #DB8C33;
+    border-radius: 100%;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    margin: 20px;
+}
+
+.contact img{
+    height: 30px;
+    width: 30px;
+}
